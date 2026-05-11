@@ -1,0 +1,83 @@
+.print-offscreen {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 210mm;
+  padding: 12mm;
+  background: #fff;
+  color: #111;
+}
+
+.agreement-print {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.45;
+  max-width: 100%;
+}
+
+.agreement-print__header {
+  border-bottom: 2px solid #222;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.agreement-print__title {
+  margin: 0;
+  font-size: 18pt;
+  font-weight: 700;
+}
+
+.agreement-print__meta {
+  margin: 0.35rem 0 0;
+  font-size: 9pt;
+  color: #444;
+}
+
+.agreement-print__section h2 {
+  margin: 1rem 0 0.5rem;
+  font-size: 12pt;
+  font-weight: 700;
+}
+
+.agreement-print__dl {
+  margin: 0;
+}
+
+.agreement-print__dl > div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 0.25rem 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.agreement-print__dl dt {
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.agreement-print__dl dd {
+  margin: 0;
+}
+
+.agreement-print__footer {
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #ccc;
+  font-size: 8pt;
+  color: #555;
+}
+
+.agreement-print__footer p {
+  margin: 0;
+}
+
+@media print {
+  .print-offscreen {
+    position: static;
+    left: auto;
+    width: auto;
+    padding: 0;
+  }
+}
